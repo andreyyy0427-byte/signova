@@ -1,0 +1,24 @@
+{
+  "name": "signova-gui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SIGNOVA — American Sign Language to Ilocano Speech & Text Translator GUI (Laptop Simulation)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "lucide-vue-next": "^1.0.0",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  }
+}

@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  [data-theme='dark'] {
+    --bg-app: #0b1117;
+    --bg-surface: #131c26;
+    --bg-surface-2: #1b2735;
+    --bg-elevated: #223142;
+    --border-subtle: rgba(148, 163, 184, 0.16);
+    --border-strong: rgba(148, 163, 184, 0.3);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --accent: #14b8a6;
+    --accent-strong: #0d9488;
+    --accent-soft: rgba(20, 184, 166, 0.15);
+    --accent-text: #5eead4;
+    --warn: #f59e0b;
+    --danger: #f43f5e;
+  }
+
+  [data-theme='light'] {
+    --bg-app: #f1f5f9;
+    --bg-surface: #ffffff;
+    --bg-surface-2: #f8fafc;
+    --bg-elevated: #e2e8f0;
+    --border-subtle: rgba(15, 23, 42, 0.1);
+    --border-strong: rgba(15, 23, 42, 0.22);
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --accent: #0d9488;
+    --accent-strong: #0f766e;
+    --accent-soft: rgba(13, 148, 136, 0.12);
+    --accent-text: #0f766e;
+    --warn: #d97706;
+    --danger: #e11d48;
+  }
+
+  [data-theme='high-contrast'] {
+    --bg-app: #000000;
+    --bg-surface: #0a0a0a;
+    --bg-surface-2: #141414;
+    --bg-elevated: #1f1f1f;
+    --border-subtle: rgba(255, 255, 255, 0.45);
+    --border-strong: rgba(250, 204, 21, 0.85);
+    --text-primary: #ffffff;
+    --text-secondary: #facc15;
+    --text-muted: #e5e7eb;
+    --accent: #facc15;
+    --accent-strong: #eab308;
+    --accent-soft: rgba(250, 204, 21, 0.2);
+    --accent-text: #fef08a;
+    --warn: #fb923c;
+    --danger: #ff4d6d;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    font-family:
+      'Inter',
+      'Segoe UI',
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      sans-serif;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.app-surface {
+  background-color: var(--bg-surface);
+  border-color: var(--border-subtle);
+}
+
+.app-surface-2 {
+  background-color: var(--bg-surface-2);
+  border-color: var(--border-subtle);
+}
+
+.app-elevated {
+  background-color: var(--bg-elevated);
+  border-color: var(--border-strong);
+}
+
+.text-primary-theme {
+  color: var(--text-primary);
+}
+
+.text-secondary-theme {
+  color: var(--text-secondary);
+}
+
+.text-muted-theme {
+  color: var(--text-muted);
+}
+
+.border-theme {
+  border-color: var(--border-subtle);
+}
+
+.border-theme-strong {
+  border-color: var(--border-strong);
+}
+
+/* Speaking audio waveform animation */
+@keyframes signova-wave {
+  0%,
+  100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.wave-bar {
+  animation: signova-wave 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* Custom sleek scrollbar for touch panels */
+.signova-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.signova-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.signova-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 9999px;
+}
+.signova-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
